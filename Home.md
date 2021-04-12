@@ -6,14 +6,14 @@ Aquesta pràctica s'ha realitzat a l'assignatura de la UOC Tipologia i Cicle De 
 
 **Membres de l'equip:**
 
-La pràctica ha estat desenvolupada en la seva major part per **** Antonio Nogueras Bayona** i **Alexandre Casanovas Vazquez**.**
+La pràctica ha estat desenvolupada en la seva major part per **Antonio Nogueras Bayona i Alexandre Casanovas Vazquez**
 
-Codi final:
+**Codi final:**
 
 Al final s'ha decidit finalitzar-la i entregar-la per separat. 
 Aquesta pràctica correspon a: **Antonio Nogueras Bayona**
 
-Codi font
+**Codi font**
 
 scraping_meneame.ipynb
 
